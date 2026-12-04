@@ -1,0 +1,5 @@
+{
+  "name": "flaky-hunter",
+  "owner": { "name": "your-github-username" },
+  "plugins": [{ "name": "flaky-hunter", "source": "./" }]
+}
